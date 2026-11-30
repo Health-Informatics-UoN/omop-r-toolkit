@@ -19,5 +19,5 @@ jobs:
   export-renv-lockfile:
   # osv doesn't support rv lockfiles, but it does support renv
   # rv can export an renv lockfile
-  uses: ./.github/workflows/osv-scan-rv.yml
-  secrets: inherit
+    uses: ./.github/workflows/osv-scan-rv.yml
+    secrets: inherit
