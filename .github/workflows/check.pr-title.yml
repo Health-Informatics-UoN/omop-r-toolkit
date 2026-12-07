@@ -10,6 +10,6 @@ on:
 
 jobs:
   main:
-    uses: health-informatics-uon/workflows/.github/workflows/pr-title.yml@a6df235e485b38a0dc87dad5c17126bbe582def9 # v 1.9.1
+    uses: health-informatics-uon/workflows/.github/workflows/pr-title.yml@a2441a2df3bce0a52287e5118a4003d116d556b7 # v 1.11.2
     permissions:
       pull-requests: read
